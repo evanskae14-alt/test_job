@@ -46,4 +46,7 @@ for log in logs:
         info += 1 
 
 print(error, warning, info )
+
+
+"I am going to make a branch about this"
     
